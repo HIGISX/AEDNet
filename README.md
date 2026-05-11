@@ -33,3 +33,7 @@ DRL：Billboards_MCLP_DRL.ipynb
 Gurobi：Billboards_MCLP_solver.ipynb  
 GA：Billboards_MCLP_GA.ipynb  
 
+## Acknowledgements
+
+The core algorithm of this project is supported by the [HiSpot](https://github.com/HIGISX/hispot) library.  
+We sincerely thank HiSpot for providing essential algorithmic support for location optimization research and applications.
